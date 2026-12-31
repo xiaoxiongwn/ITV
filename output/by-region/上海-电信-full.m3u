@@ -1298,12 +1298,6 @@ http://live1.gatv.com.cn:85/live/GGPD_ggpdzm.m3u8
 http://tv.drs.ganzitv.com:8100/channellive/gztv.flv
 #EXTINF:-1,安顺新闻
 http://ls.qingting.fm/live/5022203/64k.m3u8
-#EXTINF:-1,文山州新闻综合
-https://hwapi.yntv.net/ew265l/29vf20.m3u8
-#EXTINF:-1,云南都市
-https://hwapi.yntv.net/62hdvf/rjwt14.m3u8
-#EXTINF:-1,云南娱乐
-https://hwapi.yntv.net/62hdvf/q9vs1b.m3u8
 #EXTINF:-1,NU
 https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV10.m3u8
 #EXTINF:-1,陕西新闻资讯
@@ -1588,8 +1582,6 @@ http://60.222.246.220:19433/hls1.m3u8
 https://fvsln5ps.live.sxmty.com/live/hls/7922d2cdc4734bb3921826418cfa992d/cd7756e2135a48758e73017d502d8ec1-1.m3u8
 #EXTINF:-1,古县综合
 https://l2fpdktp.live.sxmty.com/live/hls/e4c3b363cc4549788e2d983f403e07db/d99ce1eb686e41b9afc888110bd95aa7.m3u8?zshanxd
-#EXTINF:-1,大宁综合
-http://live.daningtv.com/aac_dngb/playlist.m3u8
 #EXTINF:-1,汾西综合
 https://qmmqvzoz.live.sxmty.com/live/hls/f24f8a390c084386a564074c9260100c/be3fdf07606145739ab2c4b80fe0136a.m3u8
 #EXTINF:-1,内蒙古蒙语卫视
@@ -1744,10 +1736,6 @@ https://stream2.jlntv.cn/jilin1/sd/live.m3u8
 https://stream2.jlntv.cn/sptv/sd/live.m3u8
 #EXTINF:-1,延边朝鲜语综合
 http://srs.iyb983.cn/video/ybtv1/index.m3u8
-#EXTINF:-1,延边朝鲜语综合
-https://srs.iyb983.cn/video/ybtv1/index.m3u8
-#EXTINF:-1,延边汉语综合
-https://srs.iyb983.cn/video/ybtv2/index.m3u8
 #EXTINF:-1,松原公共频道
 http://stream8.jlntv.cn/sytv2/sd/live.m3u8
 #EXTINF:-1,松原新闻综合 [Geo-blocked]
@@ -2230,8 +2218,6 @@ http://111.196.133.116:20000/rtp/239.3.1.125:8001
 http://111.196.133.116:20000/rtp/239.3.1.126:8001
 #EXTINF:-1,精品电影 (1080p)
 http://183.207.248.71/cntv/live1/jdianying/jdianying
-#EXTINF:-1,美食星球
-http://167.88.62.43:64017/0.ts
 #EXTINF:-1,美食星球
 https://hrtv.118138.xyz/hr/576O6aOf5pif55CD.m3u8
 #EXTINF:-1,萬州三峽移民 (576p)
