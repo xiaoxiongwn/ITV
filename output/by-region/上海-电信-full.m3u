@@ -1808,16 +1808,10 @@ http://tvpull.dxhmt.cn:9081/tv/11481-1.m3u8
 http://live.dxhmt.cn:9080/13619822555/ff0d20a1d7c840a3850bfdab119943ac.m3u8
 #EXTINF:-1,湖北综合
 http://183.94.146.79:9901/tsfile/live/0127_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1,湖北经视
-http://183.94.146.79:9901/tsfile/live/0128_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1,湖北生活
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hbty
 #EXTINF:-1,湖北教育
 http://183.94.146.79:9901/tsfile/live/1017_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1,湖北影视
-http://183.94.146.79:9901/tsfile/live/0107_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1,湖北垄上
-http://183.94.146.79:9901/tsfile/live/1015_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1,武汉新闻综合
 http://ls.qingting.fm/live/20198/64k.m3u8
 #EXTINF:-1,江夏新闻综合
@@ -1870,10 +1864,6 @@ https://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE
 http://live.hnxttv.com:9601/live/xwzh/800K/tzwj_video.m3u8
 #EXTINF:-1,岳阳公共 (576p)
 http://live.hnxttv.com:9601/live/dspd/800K/tzwj_video.m3u8?BVUUID=C236454D-5355-2F5F-FA96-1887C72E55CE&auth=654837809071524@615@2E9A5FD0B225B012E3178551CF3754A8
-#EXTINF:-1,湖南金鹰纪实
-http://198.204.228.26/live/hnjyjsa.m3u8
-#EXTINF:-1,湖南金鹰纪实
-http://173.208.212.130:8181/1080p/hnjyjsa.m3u8
 #EXTINF:-1,湘潭公共 (576p)
 http://live.hnxttv.com:9601/live/dspd/800K/tzwj_video.m3u8
 #EXTINF:-1,湘潭公共频道
@@ -2224,10 +2214,6 @@ https://epg.pw/stream/c7df950876e6a1ceb8be74ee86f9f702cebbbae29f1d15124ef8f86fd4
 https://stream2.jlntv.cn/liaoyuan1/sd/live.m3u8
 #EXTINF:-1,迁西综合频道
 https://jwcdnqx.hebyun.com.cn/live/qxzhpd/1500k/tzwj_video.m3u8
-#EXTINF:-1,金川乡村
-http://live.jinchuanrmt.com:90/live/jcxc.m3u8?zsicd
-#EXTINF:-1,金川乡村频道
-http://live.jinchuanrmt.com:90/live/jcxc.m3u8
 #EXTINF:-1,闯关东
 http://173.208.234.146/live/lbchuangguandong.m3u8
 #EXTINF:-1,雍正王朝
