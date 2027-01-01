@@ -1,102 +1,102 @@
 {
- "generated_at": "2027-01-01 14:35:15",
+ "generated_at": "2027-01-01 23:17:49",
  "stages": [
   {
    "stage": "采集",
-   "t": "14:35:16",
+   "t": "23:17:49",
    "subscribe_sources": 19,
    "raw_rows": 19,
    "channels": 15081
   },
   {
    "stage": "预过滤",
-   "t": "14:35:16",
+   "t": "23:17:49",
    "extra_candidates": 84,
    "before": 15165,
    "after": 14363
   },
   {
    "stage": "测速",
-   "t": "14:48:25",
-   "unique_urls": 3785,
-   "ok": 274,
-   "fail": 3512,
+   "t": "23:25:55",
+   "unique_urls": 2175,
+   "ok": 303,
+   "fail": 1873,
    "unaccounted": 0,
-   "frozen_skipped": 10588,
+   "frozen_skipped": 12201,
    "retest": 583,
-   "channels_in": 3902,
-   "channels_out": 277,
+   "channels_in": 2289,
+   "channels_out": 310,
    "proxy_rescued": 0,
    "force_direct": false
   },
   {
    "stage": "ffmpeg",
-   "t": "14:48:55",
-   "before": 277,
-   "after": 268
+   "t": "23:26:19",
+   "before": 310,
+   "after": 310
   },
   {
    "stage": "流畅度闸门",
-   "t": "14:49:56",
-   "candidates_probed": 267,
-   "candidates_passed": 251,
+   "t": "23:27:25",
+   "candidates_probed": 310,
+   "candidates_passed": 281,
    "fallback": 0,
-   "channels_total": 232,
-   "channels_covered": 219,
-   "median_kbps": 1145
+   "channels_total": 267,
+   "channels_covered": 246,
+   "median_kbps": 1754
   },
   {
    "stage": "合并",
-   "t": "14:49:56",
-   "channels": 217
+   "t": "23:27:25",
+   "channels": 242
   },
   {
    "stage": "黑名单",
-   "t": "14:49:56",
-   "before": 217,
-   "after": 91
+   "t": "23:27:25",
+   "before": 242,
+   "after": 100
   },
   {
    "stage": "沿用上一轮",
-   "t": "14:49:56",
-   "before": 91,
-   "after": 435
+   "t": "23:27:25",
+   "before": 100,
+   "after": 447
   },
   {
    "stage": "历史种子",
-   "t": "14:49:56",
+   "t": "23:27:25",
    "added": 465,
-   "channels": 900
+   "channels": 912
   },
   {
    "stage": "内网/组播过滤",
-   "t": "14:49:56",
-   "before": 856,
-   "after": 846
+   "t": "23:27:25",
+   "before": 868,
+   "after": 858
   },
   {
    "stage": "源分级分流",
-   "t": "14:51:21",
-   "main": 791,
-   "maybe": 0,
-   "weak_backup_removed": 3,
-   "recent": 705
+   "t": "23:28:37",
+   "main": 496,
+   "maybe": 362,
+   "weak_backup_removed": 112,
+   "recent": 403
   }
  ],
  "counters": {
   "subscribe_sources": 19,
-  "frozen_skipped": 10588,
+  "frozen_skipped": 12201,
   "revived": 583,
-  "frozen_total": 10212,
-  "probe_pool": 3785,
+  "frozen_total": 11822,
+  "probe_pool": 2175,
   "recent_urls": 583,
-  "main_channels": 791,
-  "maybe_channels": 0,
-  "recent_channels": 705,
-  "fresh_channels": 86,
-  "fresh_entries": 96,
+  "main_channels": 496,
+  "maybe_channels": 2,
+  "recent_channels": 403,
+  "fresh_channels": 93,
+  "fresh_entries": 105,
   "whitelist_channels": 51,
-  "updated": "2027-01-01 14:51:31",
+  "updated": "2027-01-01 23:28:42",
   "channels": 51,
   "entries": 92,
   "cctv": 18,
@@ -104,9 +104,9 @@
   "sat_total": 32,
   "regions": 27,
   "region_channels": 1941,
-  "res_known": 4,
-  "q1080_channels": 3,
-  "q4k_channels": 1,
+  "res_known": 1,
+  "q1080_channels": 1,
+  "q4k_channels": 0,
   "local_channels": 329,
   "local_entries": 495,
   "total_channels": 380,
@@ -120,28 +120,25 @@
  },
  "notes": [],
  "probe_reasons": {
-  "exc_probe": 607,
-  "seg_small": 763,
-  "not_stream": 60,
-  "http_403": 95,
-  "hls_segment": 142,
-  "ctype_application/json": 394,
-  "http_503": 8,
-  "skip_dead_host": 735,
-  "http_404": 90,
-  "seg_slow": 72,
-  "http_502": 11,
-  "ctype_text/html": 436,
-  "seg_no_data": 41,
-  "empty_body": 10,
-  "invalid_content": 11,
-  "http_660": 11,
+  "http_403": 37,
+  "skip_dead_host": 620,
+  "exc_probe": 498,
+  "seg_small": 397,
+  "http_404": 67,
+  "hls_segment": 78,
+  "ctype_application/json": 5,
+  "seg_slow": 75,
   "http_500": 11,
+  "not_stream": 53,
+  "seg_no_data": 4,
+  "empty_body": 10,
+  "http_660": 4,
   "ctype_application/x-shockw": 5,
-  "http_429": 10
+  "invalid_content": 9
  },
  "provenance": {
-  "live": 274,
-  "recent": 1026
+  "live": 303,
+  "recent": 550,
+  "carried": 477
  }
 }
