@@ -1004,8 +1004,6 @@ http://107.150.60.122/live/jxtv7.m3u8
 https://play-a2.quklive.com/live/1760408109205119.m3u8
 #EXTINF:-1,赣州教育
 http://115.150.63.77:9902/tsfile/live/0001_52.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1,山东新闻
-http://ls.qingting.fm/live/60180.m3u8
 #EXTINF:-1,山东齐鲁
 http://58.56.162.102:4466/newlive/live/hls/48/live.m3u8
 #EXTINF:-1,山东生活
@@ -1854,8 +1852,6 @@ http://tv.cloudcdn.me:80/live.ts?uid=4280&deviceMac=00:1A:79:F2:0F:96&channelId=
 http://tv.cloudcdn.me:80/live.ts?uid=4280&deviceMac=00:1A:79:17:C1:7F&channelId=133119
 #EXTINF:-1,中天娱乐台
 https://hrtv.118138.xyz/hr/5Lit5aSp5aix5LmQ.m3u8
-#EXTINF:-1,中天新闻台
-http://128.14.206.166/pull-f5.flive.douyincdn.com/live/ztxw.flv
 #EXTINF:-1,中天新闻台
 http://4gtv.cnlive.club/channel/3824d067/index.m3u8?q=1782639885837
 #EXTINF:-1,中视新闻
